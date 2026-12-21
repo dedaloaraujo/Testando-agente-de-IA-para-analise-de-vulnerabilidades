@@ -11,3 +11,12 @@ Baixando o DIO Agent.
 <img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_21-19-39.png">
 <br>
 <br>
+Pedindo para o agente analisar o script, verificar vunerabilidades e corrigi-las.
+<img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_21-58-30.png">
+<br>
+<br>
+O agente encontrou a vunerabilidade, me informou qual era e corrigiu o código.
+<img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_22-16-43.png">
+<br>
+<br>
+
