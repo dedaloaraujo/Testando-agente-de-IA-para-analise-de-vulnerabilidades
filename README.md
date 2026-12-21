@@ -23,4 +23,8 @@ Pedi para o agente verificar novamente o codigo para ver se a vunerabilidade foi
 <img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_22-27-43.png">
 <br>
 <br>
+Adicionando a skill de analise de vunerabilidades.
+<img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_23-15-35.png?raw=true">
+<br>
+<br>
 
