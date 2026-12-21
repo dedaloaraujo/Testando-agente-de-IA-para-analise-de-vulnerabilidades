@@ -19,4 +19,8 @@ O agente encontrou a vunerabilidade, me informou qual era e corrigiu o código.
 <img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_22-16-43.png">
 <br>
 <br>
+Pedi para o agente verificar novamente o codigo para ver se a vunerabilidade foi corrigida.
+<img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_22-27-43.png">
+<br>
+<br>
 
