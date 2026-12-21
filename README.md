@@ -7,3 +7,7 @@ Instalando o harness Hermes.
 <img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_20-43-43.png">
 <br>
 <br>
+Baixando o DIO Agent.
+<img src="https://github.com/dedaloaraujo/Testando-agente-de-IA-para-analise-de-vulnerabilidades/blob/main/images/Screenshot_2026-12-20_21-19-39.png">
+<br>
+<br>
